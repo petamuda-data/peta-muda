@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-08",
+ "as_of": "2026-12-09",
  "counts": {
   "danger": 0,
   "warning": 0,
@@ -9,16 +9,12 @@
  "stations": [],
  "weather": [
   {
+   "title": "Warning on Strong Wind and Rough Seas",
+   "valid_to": "2026-12-10T02:00:00"
+  },
+  {
    "title": "No Advisory",
    "valid_to": null
-  },
-  {
-   "title": "Warning on Strong Wind and Rough Seas",
-   "valid_to": "2026-12-09T01:00:00"
-  },
-  {
-   "title": "THUNDERSTORMS WARNING",
-   "valid_to": "2026-12-08T22:00:00"
   }
  ]
 }
