@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-13",
+ "as_of": "2026-12-14",
  "counts": {
   "danger": 0,
   "warning": 0,
@@ -9,16 +9,16 @@
  "stations": [],
  "weather": [
   {
-   "title": "No Advisory",
-   "valid_to": null
-  },
-  {
    "title": "FIRST CATEGORY WARNING ON STRONG WINDS AND ROUGH SEAS",
    "valid_to": "2026-12-19T23:59:59"
   },
   {
    "title": "FIRST CATEGORY WARNING ON STRONG WINDS AND ROUGH SEAS",
-   "valid_to": "2026-12-14T01:00:00"
+   "valid_to": "2026-12-15T06:00:00"
+  },
+  {
+   "title": "No Advisory",
+   "valid_to": null
   }
  ]
 }
