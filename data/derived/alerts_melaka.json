@@ -1,5 +1,5 @@
 {
- "as_of": "2027-01-01",
+ "as_of": "2027-01-02",
  "counts": {
   "danger": 0,
   "warning": 0,
@@ -9,16 +9,16 @@
  "stations": [],
  "weather": [
   {
+   "title": "No Advisory",
+   "valid_to": null
+  },
+  {
    "title": "FIRST CATEGORY WARNING ON STRONG WINDS AND ROUGH SEAS",
    "valid_to": "2027-01-06T23:59:59"
   },
   {
    "title": "FIRST CATEGORY WARNING ON STRONG WINDS AND ROUGH SEAS",
-   "valid_to": "2027-01-01T21:00:00"
-  },
-  {
-   "title": "No Advisory",
-   "valid_to": null
+   "valid_to": "2027-01-02T21:00:00"
   }
  ]
 }
